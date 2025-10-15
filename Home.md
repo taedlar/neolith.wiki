@@ -5,7 +5,10 @@
 # TODO
 - Migrate legacy C code to mode recent C standards
 - Fix compile warnings
+- Organize the source files in a more structured way
+- Documentations about LPMud internals
+- Unit-tests
 
 # DONE
-- Integration with recent versions autotools
+- Integration with CMake
 - Fix i18n integration
