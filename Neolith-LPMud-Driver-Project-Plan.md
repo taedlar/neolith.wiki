@@ -3,7 +3,7 @@
 > Since git is now industry-standard of source code control, I think it better stay here than in my hard-disks. [#Annihilator](https://github.com/taedlar)
 
 # TODO
-- Incorporate Boost/OpenSSL/CURL to enable interaction with cloud APIs, LLM, ... etc.
+- Add JSON efuns `to_json()`, `from_json()`
 - Git integration (to enable git-based mudlib update while MUD running)
 - Support Clang on macOS
 
@@ -18,4 +18,6 @@
 - Console Mode for testing automations
 - Supports MSVC
 - Supports Clang / ClangCL
-
+- Incorporate Boost/OpenSSL/CURL to enable interaction with cloud APIs, LLM, ... etc.
+- Added dot-call syntax for AI coding friendly: `ob.environment()` is equivalent to `environment(ob)`. Chaining is ok, for example: `ob.environment().first_inventory()`
+  - The dot-call ignores `valid_override` master apply and must be declared with `#pragma allow_dot_call` in `func_spec.c`
