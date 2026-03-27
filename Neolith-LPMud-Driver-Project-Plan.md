@@ -19,5 +19,5 @@
 - Supports MSVC
 - Supports Clang / ClangCL
 - Incorporate Boost/OpenSSL/CURL to enable interaction with cloud APIs, LLM, ... etc.
-- Added dot-call syntax for AI coding friendly: `ob.environment()` is equivalent to `environment(ob)`. Chaining is ok, for example: `ob.environment().first_inventory()`
+- Added **dot-call** syntax for AI coding friendly: `ob.environment()` is equivalent to `environment(ob)`. Chaining is ok, for example: `ob.environment().first_inventory()`
   - The dot-call ignores `valid_override` master apply and must be declared with `#pragma allow_dot_call` in `func_spec.c`
